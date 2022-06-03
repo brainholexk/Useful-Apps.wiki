@@ -18,6 +18,7 @@ Usage steps:
 2. 将照片从弹出文件夹 _**“images”**_ 拖放到运行界面。
 3. 稍等片刻...
 4. 查看文件夹 _**“docs”**_ 。
+## C++
 ### Linear Function Calculator|一次函数计算器
 #### 中文
 ##### 主要功能
