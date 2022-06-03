@@ -28,7 +28,6 @@ Usage steps:
 ##### 如何使用
 依照提示输入两点坐标，回车查看运行结果。
 #### en-us
-Today to share a ~ ~ I am idle nothing to write about the water ~ ~ program:
 ##### Main features
 Enter the coordinates of two points in the same planar Cartesian coordinate system, and calculate the straight line expression (linear function) for these two points.
 ##### Additional features
