@@ -1,4 +1,4 @@
-< Home 主页
+< [Home|主页](https://github.com/brainholexk/Useful-Apps/wiki)
 # Simple introduction 简介
 If you don't know how to use my program, check out **this tutorial**! I'm sure this article will help you.
 
