@@ -1,5 +1,5 @@
 < [Home|主页](https://github.com/brainholexk/Useful-Apps/wiki)
-# Simple introduction 简介
+# Brief introduction 简介
 If you don't know how to use my program, check out **this tutorial**! I'm sure this article will help you.
 
 如果您不知道如何使用我的程序，请查看**本教程**！我相信这篇文章会帮助你。
