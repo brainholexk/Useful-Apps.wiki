@@ -7,7 +7,7 @@ If you don't know how to use my program, check out **this tutorial**! I'm sure t
 # Detailed list 详细列表
 ## Python
 ### Put pictures on a document (v1.2.5)|把4个相同图片插入到一个Word文档里
-#### en-us
+#### English
 Usage steps:
 1. Run the python program with IDLE or VScode.
 2. Drag and drop the photo from the pop-up folder _**"images"**_ to the run interface.
@@ -21,6 +21,13 @@ Usage steps:
 4. 查看文件夹 _**“docs”**_ 。
 ## C++
 ### Linear Function Calculator|一次函数计算器
+#### English
+##### Main features
+Enter the coordinates of two points in the same planar Cartesian coordinate system, and calculate the straight line expression (linear function) for these two points.
+##### Additional features
+The expression for the calculate linear function simultaneously prints the coordinate system (range: -35<x coordinate, y coordinate <35) to find the distance between the two points.
+##### How to use
+Enter the coordinates of the two points as prompted, and press Enter to view the results of the run.
 #### 中文
 ##### 主要功能
 输入同一平面直角坐标系两个点的坐标，计算过这两点的直线表达式（一次函数）。
@@ -28,10 +35,3 @@ Usage steps:
 计算一次函数的表达式同时打印坐标系（范围：-35<x坐标,y坐标<35），求出这两点的距离。
 ##### 如何使用
 依照提示输入两点坐标，回车查看运行结果。
-#### en-us
-##### Main features
-Enter the coordinates of two points in the same planar Cartesian coordinate system, and calculate the straight line expression (linear function) for these two points.
-##### Additional features
-The expression for the calculate linear function simultaneously prints the coordinate system (range: -35<x coordinate, y coordinate <35) to find the distance between the two points.
-##### How to use
-Enter the coordinates of the two points as prompted, and press Enter to view the results of the run.
